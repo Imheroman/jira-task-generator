@@ -1,0 +1,15 @@
+{
+  "fields": {
+    "project": {
+      "key": "{project_key}"
+    },
+    "summary": "{summary}",
+    "description": "{description}",
+    "issuetype": {
+      "name": "{issue_type}"
+    },
+    "priority": {
+      "name": "{priority}"
+    }
+  }
+}

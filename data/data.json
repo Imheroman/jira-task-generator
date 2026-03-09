@@ -1,0 +1,39 @@
+[
+    {
+        "fields": {
+            "summary": "[Jira 자동화 테스트 - Epic] 대분류 테스트 에픽",
+            "description": "API를 통해 자동 생성된 테스트용 에픽입니다.",
+            "issuetype": {
+                "name": "Epic"
+            },
+            "priority": {
+                "name": "High"
+            },
+            "customfield_10011": "자동화 테스트 에픽"
+        }
+    },
+    {
+        "fields": {
+            "summary": "[Jira 자동화 테스트 - Story] 중분류 테스트 스토리",
+            "description": "동일한 방식으로 생성된 테스트 스토리(Story)입니다.",
+            "issuetype": {
+                "name": "Story"
+            },
+            "priority": {
+                "name": "Medium"
+            }
+        }
+    },
+    {
+        "fields": {
+            "summary": "[Jira 자동화 테스트 - Task] 소분류 테스트 태스크",
+            "description": "동일한 방식으로 생성된 테스트 태스크(Task)입니다.",
+            "issuetype": {
+                "name": "Task"
+            },
+            "priority": {
+                "name": "Low"
+            }
+        }
+    }
+]
