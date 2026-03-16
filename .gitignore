@@ -53,3 +53,8 @@ Temporary Items
 .vscode/
 *.swp
 *.swo
+
+#personal
+.claude
+CLAUDE.md
+docs
