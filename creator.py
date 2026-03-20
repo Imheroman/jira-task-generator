@@ -1,8 +1,24 @@
+"""
+[DEPRECATED] creator.py - 기본 Jira 업로드 스크립트
+
+이 스크립트는 계층 링크(Epic Link, issueLink) 없이 이슈만 단순 생성합니다.
+Epic→Story→Task 자동 링크가 포함된 advanced-creator.py 사용을 권장합니다.
+
+    python advanced-creator.py
+"""
+
+import warnings
 import requests
 import json
 import os
 import sys
 from dotenv import load_dotenv
+
+warnings.warn(
+    "creator.py는 deprecated입니다. advanced-creator.py를 사용하세요.",
+    DeprecationWarning,
+    stacklevel=2,
+)
 
 # .env 파일 로드
 load_dotenv()
